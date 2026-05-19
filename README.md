@@ -1,25 +1,27 @@
-# 🧠 aws-comprehend-sentiment-analyzer
+<div align="center">
 
-> A full-stack sentiment analysis app powered by Amazon Comprehend (AWS NLP). Submit product reviews or any text and instantly get Positive, Negative, Neutral, and Mixed sentiment scores with interactive visualizations. Built with FastAPI backend, Streamlit frontend, and Docker Compose — no ML model training required.
+# 🧠 Sentiment-analyzer With Amazon Comprehend
+A full-stack sentiment analysis app powered by Amazon Comprehend (AWS NLP). Submit product reviews or any text and instantly get Positive, Negative, Neutral, and Mixed sentiment scores with interactive visualizations. Built with FastAPI backend, Streamlit frontend, and Docker Compose no ML model training required.
 
----
+<img width="1280" height="720" alt="Sagemaker Projects (4)" src="https://github.com/user-attachments/assets/39cc1a8f-6d32-419a-94b3-cba447da3f25" />
 
-## 📌 Table of Contents
 
-- [What You Will Learn](#-what-you-will-learn)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [How It Works](#-how-it-works)
-- [AWS Setup](#-aws-setup-required)
-- [Local Setup & Running](#-local-setup--running)
-- [API Reference](#-api-reference)
-- [Features](#-features)
-- [Supported Languages](#-supported-languages)
-- [Free Tier & Billing](#-free-tier--billing)
-- [Environment Variables](#-environment-variables)
-- [Troubleshooting](#-troubleshooting)
+<a href="https://www.buymeacoffee.com/Dheeraj3" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="50">
+</a>
 
----
+## [Subscribe](https://www.youtube.com/@dheeraj-choudhary?sub_confirmation=1) to learn more About Artificial-Intellegence, Machine-Learning, Cloud & DevOps.
+
+<p align="center">
+<a href="https://www.linkedin.com/in/dheeraj-choudhary/" target="_blank">
+  <img height="100" alt="Dheeraj Choudhary | LinkedIN"  src="https://user-images.githubusercontent.com/60597290/152035581-a7c6c0c3-65c3-4160-89c0-e90ddc1e8d4e.png"/>
+</a> 
+
+<a href="https://www.youtube.com/@dheeraj-choudhary?sub_confirmation=1">
+    <img height="100" src="https://user-images.githubusercontent.com/60597290/152035929-b7f75d38-e1c2-4325-a97e-7b934b8534e2.png" />
+</a>    
+</p>
+</div>
 
 ## 🎓 What You Will Learn
 
